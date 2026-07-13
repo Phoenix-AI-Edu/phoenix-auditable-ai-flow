@@ -19,4 +19,5 @@ This file records public project roles. Personal email addresses, private phone 
 - [ ] Read `SECURITY.md`, `CONTRIBUTING.md`, `TRADEMARKS.md` and `ENTERPRISE.md`.
 - [ ] Completed the access and responsibility handover in `docs/MAINTAINER_RUNBOOK.md`.
 - [ ] Confirmed a backup person or documented temporary single-maintainer risk acceptance.
+- [ ] Confirmed `CODEOWNERS`, branch protection and required GitHub Actions checks match the active role assignments.
 - [ ] Confirmed that enterprise leads and internal evidence remain outside the public repository.

@@ -16,6 +16,7 @@ This checklist must be completed before the clean release repository is made pub
 - [ ] Accountable Owner, Lead Maintainer, Release Manager, Security Maintainer, Brand & Commercial Owner, Community Moderator and backups are assigned in `MAINTAINERS.md`.
 - [ ] Assigned maintainers have reviewed `GOVERNANCE.md` and `docs/MAINTAINER_RUNBOOK.md`.
 - [ ] Default-branch protection, required reviews and required checks match `GOVERNANCE.md`.
+- [ ] `CODEOWNERS`, CI and Dependabot configurations have been parsed and are active in GitHub.
 - [ ] At least two authorized people can recover or administer the repository, or the Owner has recorded temporary single-maintainer risk acceptance.
 
 ## 3. Publication Pre-flight
