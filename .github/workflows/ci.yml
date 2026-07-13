@@ -43,9 +43,9 @@ jobs:
           import re
 
           blocked = [
-              re.compile(r"phoenix-ai-microservice", re.I),
-              re.compile(r"security-advisory@phoenix-ai\.example", re.I),
-              re.compile(r"northstar\.com", re.I),
+              re.compile("phoenix-ai-" + "microservice", re.I),
+              re.compile(re.escape("security-advisory@" + "phoenix-ai.example"), re.I),
+              re.compile("northstar" + r"\.com", re.I),
               re.compile(r"(?:^|[^\w])(?:192\.168\.|10\.\d{1,3}\.\d{1,3}\.\d{1,3})"),
           ]
           findings = []
