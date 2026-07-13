@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Phoenix AI enterprise diagnostic and Demo
+    url: https://phoenix-ai-edu.github.io/enterprise-ai-talent-framework/contact.html?utm_source=github&utm_medium=issues&utm_campaign=phoenix_auditable_ai_flow&utm_content=issue_contact_link
+    about: For consulting-led pilots, training, architecture, integration, and commercial support.
+  - name: Security vulnerability report
+    url: https://github.com/phoenix-ai-edu/phoenix-auditable-ai-flow/security/advisories/new
+    about: Report suspected vulnerabilities privately. Do not disclose secrets in a public issue.

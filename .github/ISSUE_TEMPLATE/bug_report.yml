@@ -1,0 +1,37 @@
+name: Bug report
+description: Report a reproducible problem in the open-source reference project.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include personal data, credentials, customer documents, or security vulnerabilities. Use Private Vulnerability Reporting for security issues.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+      description: Provide the smallest synthetic example that reproduces the issue.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: v0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: data_check
+    attributes:
+      label: Data-safety confirmation
+      options:
+        - I confirm this report contains only synthetic or public-safe information.
+    validations:
+      required: true
