@@ -13,11 +13,11 @@ This checklist must be completed before the clean release repository is made pub
 
 ## 2A. Maintainer Governance
 
-- [x] Bootstrap roles are assigned to `RINGCHEN`; Owner accepted temporary single-maintainer risk and required backup remediation within 30 days.
+- [x] Bootstrap project roles are assigned to `RINGCHEN`; Owner confirmed a second Organization administrator was established on 2026-07-13.
 - [x] Bootstrap maintainer governance, commercial boundary and runbook were included in the reviewed staging.
 - [ ] Default-branch protection, required reviews and required checks match `GOVERNANCE.md`.
 - [ ] `CODEOWNERS`, CI and Dependabot configurations have been parsed and are active in GitHub.
-- [x] Owner recorded temporary single-maintainer risk acceptance for v0.1.0; a second Organization administrator remains a 30-day remediation item.
+- [x] Temporary single-administrator remediation closed after Owner confirmed a second Organization administrator was established.
 
 ## 3. Publication Pre-flight
 - [ ] GitHub repository is created from clean whitelist staging with no private Git history.
