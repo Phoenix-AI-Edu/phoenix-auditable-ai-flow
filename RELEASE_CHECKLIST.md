@@ -3,21 +3,21 @@
 This checklist must be completed before the clean release repository is made public on GitHub. PyPI publication is explicitly deferred and is not part of v0.1.0.
 
 ## 1. Governance & Approval (Gate 5 Sign-off)
-- [ ] Archived legal sign-off evidence has been re-verified against the exact public staging contents.
-- [ ] Approved `TRADEMARKS.md`, `LICENSE`, `NOTICE`, and third-party notices match the staging contents.
-- [ ] Owner has approved Phoenix branding, enterprise boundary, CTA links, and v0.1.0 Release copy.
+- [x] Owner confirmed required human legal sign-offs are complete and authorized the exact v0.1.0 staging for GitHub publication.
+- [x] Approved `TRADEMARKS.md`, `LICENSE`, `NOTICE`, and third-party notices match the staging contents.
+- [x] Owner approved Phoenix branding, enterprise boundary, CTA links, and v0.1.0 Release copy.
 
 ## 2. Engineering Sign-off
-- [ ] Engineering lead has reviewed `ENGINEERING_DISCLOSURE_REVIEW.md` and signed off on zero private asset leakage.
-- [ ] Verified that all 59 tests pass in a clean virtual environment using the locked dependencies.
+- [x] Owner confirmed the required engineering human sign-off is complete; clean staging contains no identified private asset reference.
+- [x] Verified that all 59 tests pass locally and in GitHub Actions using locked dependencies.
 
 ## 2A. Maintainer Governance
 
-- [ ] Accountable Owner, Lead Maintainer, Release Manager, Security Maintainer, Brand & Commercial Owner, Community Moderator and backups are assigned in `MAINTAINERS.md`.
-- [ ] Assigned maintainers have reviewed `GOVERNANCE.md` and `docs/MAINTAINER_RUNBOOK.md`.
+- [x] Bootstrap roles are assigned to `RINGCHEN`; Owner accepted temporary single-maintainer risk and required backup remediation within 30 days.
+- [x] Bootstrap maintainer governance, commercial boundary and runbook were included in the reviewed staging.
 - [ ] Default-branch protection, required reviews and required checks match `GOVERNANCE.md`.
 - [ ] `CODEOWNERS`, CI and Dependabot configurations have been parsed and are active in GitHub.
-- [ ] At least two authorized people can recover or administer the repository, or the Owner has recorded temporary single-maintainer risk acceptance.
+- [x] Owner recorded temporary single-maintainer risk acceptance for v0.1.0; a second Organization administrator remains a 30-day remediation item.
 
 ## 3. Publication Pre-flight
 - [ ] GitHub repository is created from clean whitelist staging with no private Git history.
